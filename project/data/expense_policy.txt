@@ -1,0 +1,7 @@
+Expense Policy (Simulated)
+
+1. Reimbursement requests must be submitted within 30 days of the expense date.
+2. Manager approval is required for any single expense above $500.
+3. Travel expenses must include itemized receipts.
+4. Alcohol purchases are not reimbursable unless pre-approved for client events.
+5. International travel requires pre-approval from Finance and Security.
